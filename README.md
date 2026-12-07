@@ -40,7 +40,7 @@ This repository showcases:
 
 ## 🛠️ Tech Stack
 
-- **Astro** ^7.4.7 - The web framework
+- **Astro** ^7.4.14 - The web framework
 - **React** ^19.1.1 - UI component library
 - **@astrojs/node** ^11.1.12 - Node.js adapter for server deployment
 - **@astrojs/react** ^6.0.4 - React integration
